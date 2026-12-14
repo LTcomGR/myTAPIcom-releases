@@ -1,0 +1,33 @@
+{
+  "product": "myTAPIcom",
+  "releases": [
+    {
+      "version": "1.2.3",
+      "date": "2026-12-20",
+      "important": false,
+      "notes": {
+        "en": [
+          "Admin page: shows when a new myTAPIcom version is out, with what is new and whom to call to update.",
+          "Admin sign-in page: download myTAPIcom Client, already set up for this server.",
+          "Search box: press Enter on a typed phone number to call it.",
+          "Professional: each user's own Google Calendar meetings in presence (free/busy times only).",
+          "Professional: softphone on the PC, with the user's own SIP account (Auerswald COMtrexx accounts are created automatically)."
+        ],
+        "el": [
+          "Σελίδα διαχείρισης: δείχνει πότε κυκλοφορεί νέα έκδοση του myTAPIcom, τι νέο έχει και ποιον να καλέσετε για την ενημέρωση.",
+          "Σελίδα σύνδεσης διαχείρισης: λήψη του myTAPIcom Client, ήδη ρυθμισμένου για αυτόν τον διακομιστή.",
+          "Πλαίσιο αναζήτησης: πατήστε Enter σε έναν πληκτρολογημένο αριθμό τηλεφώνου για να τον καλέσετε.",
+          "Professional: οι συσκέψεις του Google Calendar κάθε χρήστη στην παρουσία (μόνο ώρες διαθέσιμος/απασχολημένος).",
+          "Professional: softphone στον υπολογιστή, με τον δικό του λογαριασμό SIP για κάθε χρήστη (στο Auerswald COMtrexx οι λογαριασμοί δημιουργούνται αυτόματα)."
+        ],
+        "de": [
+          "Admin-Seite: zeigt, wenn eine neue myTAPIcom-Version erscheint, mit den Neuerungen und wen Sie für das Update anrufen.",
+          "Anmeldeseite der Admin-Seite: myTAPIcom Client herunterladen, bereits für diesen Server eingerichtet.",
+          "Suchfeld: Enter auf einer eingegebenen Telefonnummer ruft sie an.",
+          "Professional: Besprechungen aus dem eigenen Google Calendar jedes Benutzers in der Präsenz (nur frei/belegt).",
+          "Professional: Softphone auf dem PC mit eigenem SIP-Konto je Benutzer (auf der Auerswald COMtrexx werden die Konten automatisch angelegt)."
+        ]
+      }
+    }
+  ]
+}
