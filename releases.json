@@ -2,6 +2,34 @@
   "product": "myTAPIcom",
   "releases": [
     {
+      "version": "1.2.4",
+      "date": "2026-12-15",
+      "important": false,
+      "notes": {
+        "en": [
+          "Professional, Analytics add-on: call reports (busiest hours, by user, extension and group, missed calls and call-backs, top callers; CSV and print) and wallboards for TVs.",
+          "Supervisors see the reports and wallboards of their own groups at /reports/, also on the phone.",
+          "Admin page, Users tab: locked sign-ins are listed and can be unlocked at once.",
+          "Chat: phone numbers in messages are links; one click calls them.",
+          "Runs on .NET 10 (LTS), with security updates and hardening."
+        ],
+        "el": [
+          "Professional, πρόσθετο Analytics: αναφορές κλήσεων (ώρες αιχμής, ανά χρήστη, εσωτερικό και ομάδα, αναπάντητες και επανακλήσεις, συχνότεροι καλούντες· CSV και εκτύπωση) και πίνακες κλήσεων (wallboards) για οθόνες.",
+          "Οι επόπτες βλέπουν τις αναφορές και τους πίνακες κλήσεων των ομάδων τους στο /reports/, και από το κινητό.",
+          "Σελίδα διαχείρισης, καρτέλα Χρήστες: εμφανίζει τις κλειδωμένες συνδέσεις και τις ξεκλειδώνει αμέσως.",
+          "Συνομιλία: οι αριθμοί τηλεφώνου στα μηνύματα είναι σύνδεσμοι· με ένα κλικ γίνεται η κλήση.",
+          "Λειτουργεί σε .NET 10 (LTS), με ενημερώσεις και βελτιώσεις ασφαλείας."
+        ],
+        "de": [
+          "Professional, Analytics-Add-on: Anrufberichte (Spitzenzeiten, nach Benutzer, Nebenstelle und Gruppe, verpasste Anrufe und Rückrufe, häufigste Anrufer; CSV und Druck) und Wallboards für Bildschirme.",
+          "Supervisoren sehen die Berichte und Wallboards ihrer eigenen Gruppen unter /reports/, auch auf dem Handy.",
+          "Admin-Seite, Registerkarte Benutzer: gesperrte Anmeldungen werden angezeigt und lassen sich sofort entsperren.",
+          "Chat: Telefonnummern in Nachrichten sind Links; ein Klick ruft sie an.",
+          "Läuft auf .NET 10 (LTS), mit Sicherheitsupdates und -verbesserungen."
+        ]
+      }
+    },
+    {
       "version": "1.2.3",
       "date": "2026-12-14",
       "important": false,
