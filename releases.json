@@ -2,6 +2,34 @@
   "product": "myTAPIcom",
   "releases": [
     {
+      "version": "1.2.5",
+      "date": "2026-12-16",
+      "important": false,
+      "notes": {
+        "en": [
+          "Wallboard: average call length per person and for the whole wallboard; it always fits one screen.",
+          "Wallboard: people signed out of myTAPIcom show as Signed out, and only the chosen people get a tile.",
+          "Professional, Analytics add-on: talk time totals for incoming, outgoing and all calls in the reports.",
+          "Chat: the box to write in grows with the text up to 6 lines.",
+          "Mitel: setup asks only for the OIG local password; myTAPIcom's own application registration is built in."
+        ],
+        "el": [
+          "Πίνακας κλήσεων: μέση διάρκεια κλήσης ανά άτομο και για όλο τον πίνακα· χωράει πάντα σε μία οθόνη.",
+          "Πίνακας κλήσεων: όσοι έχουν αποσυνδεθεί από το myTAPIcom εμφανίζονται ως Αποσυνδεδεμένοι, και πλακίδιο έχουν μόνο τα άτομα που επιλέχθηκαν.",
+          "Professional, πρόσθετο Analytics: σύνολα χρόνου ομιλίας για εισερχόμενες, εξερχόμενες και όλες τις κλήσεις στις αναφορές.",
+          "Συνομιλία: το πλαίσιο γραφής μεγαλώνει μαζί με το κείμενο, έως 6 γραμμές.",
+          "Mitel: η εγκατάσταση ζητά μόνο τον τοπικό κωδικό του OIG· η εγγραφή εφαρμογής του myTAPIcom είναι ενσωματωμένη."
+        ],
+        "de": [
+          "Wallboard: durchschnittliche Gesprächsdauer pro Person und für das ganze Wallboard; passt immer auf einen Bildschirm.",
+          "Wallboard: bei myTAPIcom abgemeldete Personen erscheinen als Abgemeldet, und nur die ausgewählten Personen erhalten eine Kachel.",
+          "Professional, Analytics-Add-on: Summen der Gesprächszeit für eingehende, ausgehende und alle Anrufe in den Berichten.",
+          "Chat: das Eingabefeld wächst mit dem Text bis zu 6 Zeilen.",
+          "Mitel: das Setup fragt nur nach dem lokalen OIG-Passwort; die eigene Anwendungsregistrierung von myTAPIcom ist eingebaut."
+        ]
+      }
+    },
+    {
       "version": "1.2.4",
       "date": "2026-12-15",
       "important": false,
