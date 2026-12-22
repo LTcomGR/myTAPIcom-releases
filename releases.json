@@ -2,6 +2,25 @@
   "product": "myTAPIcom",
   "releases": [
     {
+      "version": "1.3.1",
+      "date": "2026-12-22",
+      "important": false,
+      "notes": {
+        "en": [
+          "Linked sites add-on: link the myTAPIcom Servers of several sites over the company network; users see their colleagues at the other sites, call them and chat with them.",
+          "Admin page easier to read: settings as cards and rows with switches; the Live tab is split into Now and Settings."
+        ],
+        "el": [
+          "Πρόσθετο «Συνδεδεμένες τοποθεσίες»: σύνδεση των myTAPIcom Server πολλών τοποθεσιών μέσω του δικτύου της εταιρείας· οι χρήστες βλέπουν τους συναδέλφους τους στις άλλες τοποθεσίες, τους καλούν και συνομιλούν μαζί τους.",
+          "Πιο ευανάγνωστη σελίδα διαχείρισης: ρυθμίσεις σε κάρτες και γραμμές με διακόπτες· η καρτέλα Live χωρίζεται σε Τώρα και Ρυθμίσεις."
+        ],
+        "de": [
+          "Zusatzmodul „Verbundene Standorte“: die myTAPIcom Server mehrerer Standorte über das Firmennetz verbinden; Benutzer sehen ihre Kollegen an den anderen Standorten, rufen sie an und chatten mit ihnen.",
+          "Übersichtlichere Verwaltungsseite: Einstellungen als Karten und Zeilen mit Schaltern; die Registerkarte Live ist in Jetzt und Einstellungen geteilt."
+        ]
+      }
+    },
+    {
       "version": "1.3.0",
       "date": "2026-12-22",
       "important": false,
