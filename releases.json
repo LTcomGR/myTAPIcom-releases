@@ -2,6 +2,34 @@
   "product": "myTAPIcom",
   "releases": [
     {
+      "version": "1.3.0",
+      "date": "2026-12-22",
+      "important": false,
+      "notes": {
+        "en": [
+          "Professional: softphone in myTAPIcom Client; on an Auerswald COMtrexx the admin creates it with one click.",
+          "Mitel through CloudLink: every Mitel phone system with a CloudLink Gateway, beside the OIG.",
+          "Attended transfer from the call window: talk to the colleague first, then complete or cancel the transfer.",
+          "Do not disturb on or off from the tray menu and the Dashboard (Auerswald).",
+          "CRM add-on for SoftOne Soft1: caller names, each call saved in Soft1, Soft1 contacts in the search."
+        ],
+        "el": [
+          "Professional: softphone στο myTAPIcom Client· σε Auerswald COMtrexx ο διαχειριστής το δημιουργεί με ένα κλικ.",
+          "Mitel μέσω CloudLink: κάθε τηλεφωνικό κέντρο Mitel με CloudLink Gateway, εκτός από το OIG.",
+          "Μεταφορά με ενημέρωση από το παράθυρο κλήσης: πρώτα μιλάτε με τον συνάδελφο και μετά ολοκληρώνετε ή ακυρώνετε τη μεταφορά.",
+          "«Μην ενοχλείτε» ενεργό ή ανενεργό από το μενού του εικονιδίου και το Dashboard (Auerswald).",
+          "Πρόσθετο CRM για SoftOne Soft1: ονόματα καλούντων, κάθε κλήση καταγράφεται στο Soft1, επαφές του Soft1 στην αναζήτηση."
+        ],
+        "de": [
+          "Professional: Softphone im myTAPIcom Client; an einer Auerswald COMtrexx legt der Administrator es mit einem Klick an.",
+          "Mitel über CloudLink: jede Mitel-Telefonanlage mit CloudLink Gateway, zusätzlich zum OIG.",
+          "Vermittlung mit Rückfrage im Anruffenster: erst mit dem Kollegen sprechen, dann die Weiterleitung abschließen oder abbrechen.",
+          "„Nicht stören“ ein und aus im Tray-Menü und im Dashboard (Auerswald).",
+          "CRM-Add-on für SoftOne Soft1: Anrufernamen, jeder Anruf wird in Soft1 gespeichert, Soft1-Kontakte in der Suche."
+        ]
+      }
+    },
+    {
       "version": "1.2.5",
       "date": "2026-12-16",
       "important": false,
