@@ -2,6 +2,31 @@
   "product": "myTAPIcom",
   "releases": [
     {
+      "version": "1.3.2",
+      "date": "2026-12-23",
+      "important": false,
+      "notes": {
+        "en": [
+          "Professional: video calls between colleagues, PC to PC, with screen sharing.",
+          "Professional: favourites menu at a screen edge: favourite colleagues slide out to call or chat with one click.",
+          "Professional: users change or remove their own photo from the Dashboard.",
+          "Admin page: new Overview tab with what needs attention, and a Release notes button."
+        ],
+        "el": [
+          "Professional: βιντεοκλήσεις μεταξύ συναδέλφων, από υπολογιστή σε υπολογιστή, με κοινή χρήση οθόνης.",
+          "Professional: μενού αγαπημένων στην άκρη της οθόνης: οι αγαπημένοι συνάδελφοι εμφανίζονται για κλήση ή συνομιλία με ένα κλικ.",
+          "Professional: οι χρήστες αλλάζουν ή αφαιρούν τη φωτογραφία τους από το Dashboard.",
+          "Σελίδα διαχείρισης: νέα καρτέλα Επισκόπηση με ό,τι χρειάζεται προσοχή, και κουμπί Σημειώσεις έκδοσης."
+        ],
+        "de": [
+          "Professional: Videoanrufe zwischen Kollegen, von PC zu PC, mit Bildschirmfreigabe.",
+          "Professional: Favoritenmenü am Bildschirmrand: Lieblingskollegen fahren heraus, zum Anrufen oder Chatten mit einem Klick.",
+          "Professional: Benutzer ändern oder entfernen ihr eigenes Foto im Dashboard.",
+          "Verwaltungsseite: neue Registerkarte Übersicht mit allem, was Aufmerksamkeit braucht, und eine Schaltfläche Versionshinweise."
+        ]
+      }
+    },
+    {
       "version": "1.3.1",
       "date": "2026-12-22",
       "important": false,
